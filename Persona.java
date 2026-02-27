@@ -1,15 +1,13 @@
 public class Persona {
-    private String nombre;
+  protected String nombre;
 
-    public Persona(String nombre){
+  public Persona(String nombre){
+    this.nombre= nombre;
+  }
 
-        this.nombre = nombre;
-    }
-    public String getNombre(){
-        return nombre;
-    }
-
-
+  public void mostrarNombre(){
+    
+  }
 
     
 }
